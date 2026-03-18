@@ -1,6 +1,5 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import TradeJournal from "@/components/TradeJournal";
-import Journal from "@/components/Journal";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -18,7 +17,6 @@ export default function Home() {
       className={`${geistSans.className} ${geistMono.className} min-h-screen bg-[#07090d] font-sans text-zinc-50`}
     >
       <TradeJournal />
-      {/* <Journal /> */}
     </div>
   );
 }
